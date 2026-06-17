@@ -1,20 +1,20 @@
-import DNAHelix from "@/components/DNAHelix";
 import IntelligenceGateway from "@/components/IntelligenceGateway";
 import StoryChapters from "@/components/StoryChapters";
 import CapabilitiesSection from "@/components/CapabilitiesSection";
 import SignalStream from "@/components/SignalStream";
-import ManifestoSection from "@/components/ManifestoSection";
+import ManifestoTeaser from "@/components/ManifestoTeaser";
 import FinalCTA from "@/components/FinalCTA";
+import DNAHelix from "@/components/DNAHelix";
 
 export default function Home() {
   return (
     <>
       <DNAHelix />
       <IntelligenceGateway />
+      <SignalStream />
       <StoryChapters />
       <CapabilitiesSection />
-      <SignalStream />
-      <ManifestoSection />
+      <ManifestoTeaser />
       <FinalCTA />
     </>
   );
